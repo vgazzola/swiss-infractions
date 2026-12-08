@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="description" content="Criminal convictions of Swiss politicians since 2000, compiled from press reports: by party, canton, gender, offence and political position.">
+<title>Convicted while in politics — Switzerland 2000–2026</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <div class="eyebrow"><span class="flag" aria-hidden="true"></span><span data-i18n="eyebrow"></span></div>
+    <h1 data-i18n="title"></h1>
+    <p class="lede" data-i18n="lede"></p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<div class="disclaimer" role="note"><span data-i18n="disclaimer"></span> <a href="https://github.com/vgazzola/swiss-infractions/issues/new" target="_blank" rel="noopener" data-i18n="corrections"></a></div>
+
+<div class="bar">
+  <div class="seg" role="group" id="unitSeg">
+    <button data-unit="persons" class="on" data-i18n="unitPersons"></button>
+    <button data-unit="convictions" data-i18n="unitConvictions"></button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <button class="reset" id="reset" hidden data-i18n="reset"></button>
+  <div class="seg lang" role="group" id="langSeg" data-i18n-aria="langLabel">
+    <button data-lang="en" lang="en">EN</button><button data-lang="fr" lang="fr">FR</button><button data-lang="de" lang="de">DE</button><button data-lang="it" lang="it">IT</button>
+  </div>
+  <button class="theme" id="theme" data-i18n-title="themeTitle" data-i18n-aria="themeTitle">◐</button>
+</div>
+
+<main class="grid">
+  <section class="card map">
+    <h2><span data-i18n="hCanton"></span> <small data-i18n="sCanton"></small></h2>
+    <div id="map" class="tiles"></div>
+    <div id="regions"></div>
+  </section>
+
+  <section class="card party">
+    <h2><span data-i18n="hParty"></span> <small data-i18n="sParty"></small></h2>
+    <div id="party"></div>
+  </section>
+
+  <section class="card gender">
+    <h2 data-i18n="hGender"></h2>
+    <div id="gender"></div>
+  </section>
+
+  <section class="card positions">
+    <h2><span data-i18n="hPos"></span> <small data-i18n="sPos"></small></h2>
+    <div class="posgrid">
+      <div id="posplot"></div>
+      <div id="posside"></div>
+    </div>
+    <div class="note" data-i18n="posNote"></div>
+  </section>
+
+  <section class="card timeline">
+    <h2><span data-i18n="hTimeline"></span> <small data-i18n="sTimeline"></small></h2>
+    <div id="timeline"></div>
+    <div id="sevlegend" class="legend"></div>
+  </section>
+
+  <section class="card offence">
+    <h2 data-i18n="hOffence"></h2>
+    <div id="offence"></div>
+  </section>
+
+  <section class="card side">
+    <h2 data-i18n="hSanction"></h2>
+    <div id="severity"></div>
+    <h2 class="mt" data-i18n="hLevel"></h2>
+    <div id="level"></div>
+    <h2 class="mt" data-i18n="hStatus"></h2>
+    <div id="status"></div>
+  </section>
+
+  <section class="card matrix">
+    <h2><span data-i18n="hMatrix"></span> <small data-i18n="sMatrix"></small></h2>
+    <div id="matrix" class="mx"></div>
+  </section>
+
+  <section class="card cases">
+    <div class="caseshead">
+      <h2><span data-i18n="hCases"></span> <small id="casecount"></small></h2>
+      <input id="q" type="search" data-i18n-ph="search" data-i18n-aria="search">
+    </div>
+    <div class="tablewrap"><table id="table"></table></div>
+  </section>
+</main>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <button class="close" id="close" aria-label="Close">×</button>
+  <div id="dcontent"></div>
+</aside>
+
+<footer class="foot">
+  <p data-i18n="footRepo"></p>
+  <p data-i18n="footMethod"></p>
+  <p data-i18n="footBias"></p>
+  <p><span data-i18n="footBase"></span>
+    <a href="https://www.wahlen.admin.ch/de/2023/ch/23-table-results-national-council-election/" target="_blank" rel="noopener" data-i18n="src1"></a> ·
+    <a href="https://www.srf.ch/news/schweiz/wahlen-2023/wahlen-2023-der-neue-nationalrat-ein-spiegel-der-schweizer-bevoelkerung" target="_blank" rel="noopener" data-i18n="src2"></a> ·
+    <a href="https://diezahlen.ch/reihen/ch-bfs-verurteilte-erwachsene-straftat/geschlecht/frauen/" target="_blank" rel="noopener" data-i18n="src3"></a> ·
+    <a href="https://bfs.admin.ch/bfs/de/home/aktuell/neue-veroeffentlichungen.gnpdetail.2022-0498.html" target="_blank" rel="noopener" data-i18n="src4"></a></p>
+</footer>
+
+<div id="tip" class="tip" role="tooltip"></div>
+<script src="i18n.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

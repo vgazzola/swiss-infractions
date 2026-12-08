@@ -1,7 +1,7 @@
 // UI translations. Data keys (categories, parties, …) are stable English ids; these maps give display labels.
 window.I18N = {
 en: {
-  disclaimer:"Compiled from press reports; may contain errors. Verdicts marked “under appeal” are not final and the presumption of innocence applies.",
+  disclaimer:"Compiled exclusively from public, cited sources (press reports and court communiqués, linked for every case); may contain errors. Verdicts marked “under appeal” are not final and the presumption of innocence applies.",
   corrections:"Report a correction or removal request →",
   dNotFinal:"Not final: this verdict is under appeal and the presumption of innocence applies.",
   footRepo:"<b>Data & code.</b> <a href=\"https://github.com/vgazzola/swiss-infractions\" target=\"_blank\" rel=\"noopener\">github.com/vgazzola/swiss-infractions</a> — the full dataset with every source is in <a href=\"data/convictions.csv\">data/convictions.csv</a>. Convictions later overturned are not published.",
@@ -60,7 +60,7 @@ en: {
   na:'n/a'
 },
 fr: {
-  disclaimer:"Compilé à partir d’articles de presse ; des erreurs sont possibles. Les jugements « en appel » ne sont pas définitifs et la présomption d’innocence s’applique.",
+  disclaimer:"Compilé exclusivement à partir de sources publiques et citées (articles de presse et communiqués judiciaires, liés pour chaque cas) ; des erreurs sont possibles. Les jugements « en appel » ne sont pas définitifs et la présomption d’innocence s’applique.",
   corrections:"Signaler une correction ou demander un retrait →",
   dNotFinal:"Non définitif : ce jugement fait l’objet d’un recours et la présomption d’innocence s’applique.",
   footRepo:"<b>Données et code.</b> <a href=\"https://github.com/vgazzola/swiss-infractions\" target=\"_blank\" rel=\"noopener\">github.com/vgazzola/swiss-infractions</a> — le jeu de données complet, avec toutes les sources, se trouve dans <a href=\"data/convictions.csv\">data/convictions.csv</a>. Les condamnations annulées par la suite ne sont pas publiées.",
@@ -119,7 +119,7 @@ fr: {
   na:'n.d.'
 },
 de: {
-  disclaimer:"Aus Medienberichten zusammengestellt; Fehler sind möglich. Als „angefochten“ markierte Urteile sind nicht rechtskräftig, es gilt die Unschuldsvermutung.",
+  disclaimer:"Ausschliesslich aus öffentlichen, zitierten Quellen zusammengestellt (Medienberichte und Gerichtsmitteilungen, bei jedem Fall verlinkt); Fehler sind möglich. Als „angefochten“ markierte Urteile sind nicht rechtskräftig, es gilt die Unschuldsvermutung.",
   corrections:"Korrektur oder Löschung beantragen →",
   dNotFinal:"Nicht rechtskräftig: Dieses Urteil ist angefochten, es gilt die Unschuldsvermutung.",
   footRepo:"<b>Daten und Code.</b> <a href=\"https://github.com/vgazzola/swiss-infractions\" target=\"_blank\" rel=\"noopener\">github.com/vgazzola/swiss-infractions</a> – der vollständige Datensatz mit allen Quellen liegt in <a href=\"data/convictions.csv\">data/convictions.csv</a>. Später aufgehobene Verurteilungen werden nicht veröffentlicht.",
@@ -178,7 +178,7 @@ de: {
   na:'k. A.'
 },
 it: {
-  disclaimer:"Raccolto da articoli di stampa; possono esserci errori. Le sentenze «impugnate» non sono definitive e vale la presunzione d’innocenza.",
+  disclaimer:"Raccolto esclusivamente da fonti pubbliche e citate (articoli di stampa e comunicati dei tribunali, collegati per ogni caso); possono esserci errori. Le sentenze «impugnate» non sono definitive e vale la presunzione d’innocenza.",
   corrections:"Segnala una correzione o chiedi una rimozione →",
   dNotFinal:"Non definitiva: questa sentenza è impugnata e vale la presunzione d’innocenza.",
   footRepo:"<b>Dati e codice.</b> <a href=\"https://github.com/vgazzola/swiss-infractions\" target=\"_blank\" rel=\"noopener\">github.com/vgazzola/swiss-infractions</a> – il set di dati completo, con tutte le fonti, si trova in <a href=\"data/convictions.csv\">data/convictions.csv</a>. Le condanne annullate in seguito non sono pubblicate.",

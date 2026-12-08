@@ -1,8 +1,8 @@
 # Swiss politicians' criminal convictions, 2000–2026
 
-An interactive site showing criminal convictions of Swiss politicians since 2000, compiled from press reports and court communiqués. You can break the cases down by party, canton, language region, gender, office level, offence type, sanction and political position. The site is available in English, French, German and Italian.
+An interactive site showing criminal convictions of Swiss politicians since 2000, compiled exclusively from public, cited sources: press reports and court communiqués, with a link for every case. You can break the cases down by party, canton, language region, gender, office level, offence type, sanction and political position. The site is available in English, French, German and Italian.
 
-**Live site:** _to be set (GitHub Pages + custom domain)_
+**Live site:** https://verdicts.kurcze.dev
 
 ## Data
 `data/convictions.csv` has one row per conviction (132 rows, 122 people). Each row includes its source URL(s).
